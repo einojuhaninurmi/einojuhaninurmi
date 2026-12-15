@@ -4,17 +4,17 @@
 
 I'm **Einojuhani Nurmi**, a mechanical engineering student at **Aalto University** in Finland. I build robots and write the software that connects their cameras, sensors and motors.
 
-The rover on the left is [KIPINÄ](https://github.com/einojuhaninurmi/Vision-to-RC-car-Huskylens-). I wrote the firmware that sends camera detections over LoRa. Our team won the Sähköpaja competition with it. The arm on the desk is based on the [SO-101](https://github.com/einojuhaninurmi/SO-101) we used at Junction 2026.
+Our team won the Sähköpaja competition with [KIPINÄ](https://github.com/einojuhaninurmi/Vision-to-RC-car-Huskylens-), the rover in the animation. I wrote the firmware that sends its camera detections over LoRa. The arm on the desk is based on the [SO-101](https://github.com/einojuhaninurmi/SO-101) we used at Junction 2026.
 
 ### <img src="./assets/projects.svg" alt="Selected projects" width="255">
 
 <p align="center">
-  <a href="https://github.com/einojuhaninurmi/Vision-to-RC-car-Huskylens-"><img src="./assets/kipina.svg" width="400" alt="KIPINÄ — Our rover tracks a person and sends their estimated position over LoRa."></a>
+  <a href="https://github.com/einojuhaninurmi/Vision-to-RC-car-Huskylens-"><img src="./assets/kipina.svg" width="400" alt="KIPINÄ — Our rover tracks a person and sends their estimated position over LoRa."></a> &emsp;
   <a href="https://github.com/einojuhaninurmi/SO-101"><img src="./assets/so-101.svg" width="400" alt="SO-101 — We recorded brick handling from three angles to train an arm for inspection."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/einojuhaninurmi/sensorbench"><img src="./assets/sensorbench.svg" width="400" alt="SensorBench — Captures ESP32 sensor readings, checks data quality and logs results in SQLite."></a>
+  <a href="https://github.com/einojuhaninurmi/sensorbench"><img src="./assets/sensorbench.svg" width="400" alt="SensorBench — Captures ESP32 sensor readings, checks data quality and logs results in SQLite."></a> &emsp;
   <a href="https://github.com/einojuhaninurmi/Production-optimization-in-a-machine-shop-environment"><img src="./assets/machine-shop.svg" width="400" alt="Machine shop optimizer — Allocates time on three machines as unit prices change with production volume."></a>
 </p>
 
