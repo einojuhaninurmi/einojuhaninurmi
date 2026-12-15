@@ -1,5 +1,6 @@
 <img src="./assets/workshop.gif" alt="Einojuhani Nurmi's pixel art workshop. KIPINÄ rolls across the floor, a robot arm moves on the desk and a flying car passes the window." width="100%">
 
+
 <img width="132" height="36" alt="ABOUT ME" src="https://github.com/user-attachments/assets/0d592a2c-b9f8-4205-b9fc-125f8a35fea1" />
 
 
@@ -7,7 +8,9 @@ I'm **Einojuhani Nurmi**, a mechanical engineering student at **Aalto University
 
 Our team won the Sähköpaja competition with [KIPINÄ](https://github.com/einojuhaninurmi/Vision-to-RC-car-Huskylens-), the rover in the animation. I wrote the firmware that sends its camera detections over LoRa. The arm on the desk is based on the [SO-101](https://github.com/einojuhaninurmi/SO-101) we used at Junction 2026.
 
+
 <img width="191" height="30" alt="selected project" src="https://github.com/user-attachments/assets/69046f16-e17a-4ebb-8dd4-b2594305e55b" />
+
 
 <p align="center">
   <a href="https://github.com/einojuhaninurmi/Vision-to-RC-car-Huskylens-"><img src="./assets/kipina.svg" width="400" alt="KIPINÄ — Our rover tracks a person and sends their estimated position over LoRa."></a> &emsp;
