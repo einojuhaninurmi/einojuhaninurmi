@@ -1,6 +1,8 @@
 <img src="./assets/workshop.gif" alt="Einojuhani Nurmi's pixel art workshop. KIPINÄ rolls across the floor, a robot arm moves on the desk and a flying car passes the window." width="100%">
 
 ### <img src="./assets/about.svg" alt="About me" width="148">
+<img width="132" height="36" alt="ABOUT ME" src="https://github.com/user-attachments/assets/0d592a2c-b9f8-4205-b9fc-125f8a35fea1" />
+
 
 I'm **Einojuhani Nurmi**, a mechanical engineering student at **Aalto University** in Finland. I build robots and write the software that connects their cameras, sensors and motors.
 
