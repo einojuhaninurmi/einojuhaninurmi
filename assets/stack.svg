@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="206" viewBox="0 0 812 206" role="img">
+<title>Tech stack</title>
+<rect width="812" height="206" rx="12" fill="#141b2d"/>
+<g font-family="ui-monospace,Consolas,'Liberation Mono',monospace">
+<text x="24" y="33" fill="#7fe7ae" font-weight="bold" font-size="17" letter-spacing="1.8">&gt; TECH STACK</text>
+<path d="M25 86H787 M25 123H787 M25 160H787" stroke="#304058"/>
+<g font-size="16" font-weight="bold">
+<text x="25" y="73" fill="#7fe7ae">Programming</text>
+<text x="25" y="110" fill="#ffab69">Electronics</text>
+<text x="25" y="147" fill="#7acbff">CAD</text>
+<text x="25" y="184" fill="#ffd16a">Machine learning</text>
+</g></g>
+<g fill="#e1e9f4" font-family="Arial,'Liberation Sans',sans-serif" font-size="18" xml:space="preserve">
+<text x="228" y="73">Python   ·   C++   ·   MATLAB   ·   SQL</text>
+<text x="228" y="110">ESP32   ·   Arduino   ·   KiCad   ·   LoRa   ·   HuskyLens</text>
+<text x="228" y="147">SOLIDWORKS   ·   Creo   ·   OpenSCAD</text>
+<text x="228" y="184">LeRobot   ·   OpenVINO   ·   scikit-learn</text>
+</g>
+</svg>
